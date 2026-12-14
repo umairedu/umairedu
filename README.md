@@ -1,4 +1,4 @@
-I'm a DevOps engineer in Dubai. I work mostly with AWS, Kubernetes, Terraform and Argo CD.
+I'm a DevOps engineer in Karachi, Pakistan. I work mostly with AWS, Kubernetes, Terraform and Argo CD.
 
 When I solve a problem at work that other teams probably have too, I rebuild the fix as a small public project that anyone can run, and I write down what went wrong and what I changed.
 

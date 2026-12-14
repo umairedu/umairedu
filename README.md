@@ -18,4 +18,4 @@ The longer story behind each project is on [Medium](https://medium.com/@umairedu
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/umairkh)
+[LinkedIn](https://www.linkedin.com/in/umairedu/)
